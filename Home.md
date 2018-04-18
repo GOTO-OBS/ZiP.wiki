@@ -1,6 +1,5 @@
 ## Things that still need doing
 
-* Make executable
 * At the moment the program assumes a comprehensive PSF fit (high order polynomial). It will crash if lower. I will fix this, but with the current GOTO PSF a simple model will ruin the subtraction. 
 * A better F-ratio method
 * A comprehensive fits checker (to make sure input files are compatible with the program)
