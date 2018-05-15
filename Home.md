@@ -4,7 +4,7 @@
 * A comprehensive fits checker (to make sure input files are compatible with the program)
 * Put in some test images (GOTO files are too large!)
 * Quantitative [[tests]]
-* Add a transient extractor? 
+
 
 
 ## Current progress
