@@ -15,7 +15,7 @@ To run ZiP at the moment.
 
 It can now select the most appropriate reference frame if you have a directory of reference frames
 
-'Python3 ZOGYP.py [image1]'
+`Python3 ZOGYP.py [image1]` 
 
 or to test 
 
