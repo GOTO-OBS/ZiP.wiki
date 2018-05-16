@@ -1,8 +1,8 @@
 ## Things that still need doing
  
-* A better F-ratio method
 * A comprehensive fits checker (to make sure input files are compatible with the program)
 * Put in some test images (GOTO files are too large!)
+* Mask saturated sources
 * Quantitative [[tests]]
 
 
