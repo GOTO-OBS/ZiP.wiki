@@ -1,11 +1,8 @@
 ## Things that still need doing
  
-* A comprehensive fits checker (to make sure input files are compatible with the program)
+
 * Put in some test images (GOTO files are too large!)
-* Mask saturated sources
-* Quantitative [[tests]]
-
-
+* Mask saturated sources (potentially done, further testing needed)
 
 ## Current progress
 
