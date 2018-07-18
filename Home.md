@@ -1,7 +1,5 @@
 ## Things that still need doing
  
-
-* Put in some test images (GOTO files are too large!)
 * Mask saturated sources (potentially done, further testing needed)
 
 ## Current progress
