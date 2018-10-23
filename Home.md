@@ -1,7 +1,3 @@
-## Things that still need doing
- 
-* Mask saturated sources (potentially done, further testing needed)
-
 ## Current progress
 
 To run ZiP at the moment.
